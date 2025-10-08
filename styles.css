@@ -1,0 +1,25 @@
+/* Rating badges styling */
+#custom-movie-ratings {
+    display: inline-flex !important;
+    gap: 8px !important;
+    align-items: center !important;
+    margin-left: 12px !important;
+  }
+  
+  .rating-badge {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+    padding: 4px 8px !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    border-radius: 4px !important;
+    white-space: nowrap !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+    cursor: default !important;
+  }
+  
+  .rating-badge:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+  }
